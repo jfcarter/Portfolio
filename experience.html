@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Experience | Je'Don Carter</title>
-<meta name="description" content="My work history, skills, and education as a Unity gameplay, AI, and VR developer.">
-<meta property="og:title" content="Experience | Je'Don Carter">
-<meta property="og:description" content="My work history, skills, and education as a Unity gameplay, AI, and VR developer.">
+<title>Experience and Projects | Je'Don Carter</title>
+<meta name="description" content="My work history, projects, skills, and education as a Unity gameplay, AI, and VR developer.">
+<meta property="og:title" content="Experience and Projects | Je'Don Carter">
+<meta property="og:description" content="My work history, projects, skills, and education as a Unity gameplay, AI, and VR developer.">
 <meta property="og:image" content="https://jfcarter.github.io/Portfolio/OrionsReach/img/raid.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
@@ -22,19 +22,23 @@
   <a class="brand" href="./index.html">Je'Don Carter</a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
-    <a href="./games.html">Games</a>
-    <a href="./gameplay.html">Gameplay</a>
+    <a href="./games.html">Games and Gameplay</a>
     <a href="./ai.html">AI</a>
     <a href="./leadership.html">Leadership</a>
-    <a href="./projects.html">Projects</a>
-    <a href="./experience.html" aria-current="page">Experience</a>
+    <a href="./experience.html" aria-current="page">Experience and Projects</a>
     <a href="./contact.html">Contact</a>
   </nav>
 </header>
 
 <main id="main">
-<section class="head"><h1>Experience</h1><p>I have over 8 years of experience, mostly in Unity, across games, VR training, and teaching.</p></section>
-  <section class="band" style="padding-top:0">
+<nav class="rail" aria-label="Jump to a section">
+  <a href="#work" class="on">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#education">Education</a>
+</nav>
+  <section class="head"><h1>Experience and projects</h1><p>I have over 8 years of experience, mostly in Unity, across games, VR training, and teaching.</p></section>
+  <section class="band" id="work" style="padding-top:0">
     <ol class="jobs">
       <li><div class="when">Steam Early Access, October 2026</div><div><h2>Benny's Backrooms, GameName</h2><p>I was the lead developer on a co-op horror game. I also did level design, trap design, and technical art.</p></div></li>
       <li><div class="when">August 2024 to present and October 2022 to March 2023</div><div><h2>VR/AR Research and Teaching Coordinator, Cal Poly Pomona</h2><p>I guide master's research, mentor senior project teams, teach Unity, and review code. I also give talks on interaction design, optimization, and deploying to different platforms.</p></div></li>
@@ -46,7 +50,35 @@
       <li><div class="when">June 2017 to September 2017</div><div><h2>VR Content Development Intern, High Fidelity</h2><p>I built user content and projects that passed messages between server and client scripts.</p></div></li>
     </ol>
   </section>
-  <section class="band panel">
+  <section class="band panel" id="projects">
+    <h2>Projects</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="professional" aria-pressed="false">Professional</button>
+      <button type="button" data-filter="personal" aria-pressed="false">Personal</button>
+      <button type="button" data-filter="film" aria-pressed="false">Film and extras</button>
+    </div>
+    <ul class="cards">
+      <li data-kind="professional"><a href="https://store.steampowered.com/app/2562390/Bennys_Backrooms/" target="_blank" rel="noopener"><span class="pic"><img src="https://img.youtube.com/vi/QEnpP14AGvc/maxresdefault.jpg" alt="" loading="lazy"></span><b>Benny's Backrooms</b><span class="sub">Co-op horror game on Steam</span></a></li>
+      <li data-kind="personal"><a href="./OrionsReach/"><span class="pic"><img src="./OrionsReach/img/attack.jpg" alt="" loading="lazy"></span><b>Orion's Reach</b><span class="sub">My own co-op space shooter</span></a></li>
+      <li data-kind="professional"><a href="https://youtu.be/m-k9fjYSpSA" target="_blank" rel="noopener"><span class="pic"><img src="https://img.youtube.com/vi/m-k9fjYSpSA/hqdefault.jpg" alt="" loading="lazy"></span><b>Mieron VR</b><span class="sub">VR rehab for spinal cord injuries</span></a></li>
+      <li data-kind="professional"><a href="https://store.steampowered.com/app/1141930/" target="_blank" rel="noopener"><span class="pic"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141930/404d931bb4ba840d5ba27986c09a23ff56dc988b/ss_404d931bb4ba840d5ba27986c09a23ff56dc988b.1920x1080.jpg?t=1793823513" alt="" loading="lazy"></span><b>Mondly VR</b><span class="sub">Language learning by Pearson</span></a></li>
+      <li data-kind="professional"><a href="https://store.steampowered.com/app/2018960/Neolithic_Dawn/" target="_blank" rel="noopener"><span class="pic"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018960/95b310118856fb01bed4c58d405e7ad94d0622da/ss_95b310118856fb01bed4c58d405e7ad94d0622da.1920x1080.jpg?t=1798006059" alt="" loading="lazy"></span><b>Neolithic Dawn</b><span class="sub">Animal AI for a VR survival game</span></a></li>
+      <li data-kind="professional"><a href="https://youtu.be/OxeGAmq1U_c" target="_blank" rel="noopener"><span class="pic"><img src="./assets/images/gallery/LegendsAndLore-1.jpg" alt="" loading="lazy"></span><b>Legends And Lore</b><span class="sub">Tabletop roleplaying in VR</span></a></li>
+      <li data-kind="professional"><a href="https://youtu.be/ff0kVCBfA0o" target="_blank" rel="noopener"><span class="pic"><img src="https://img.youtube.com/vi/ff0kVCBfA0o/maxresdefault.jpg" alt="" loading="lazy"></span><b>High Fidelity</b><span class="sub">Social VR content from my internship</span></a></li>
+      <li data-kind="personal"><a href="https://youtu.be/It6cPbrX9T0" target="_blank" rel="noopener"><span class="pic"><img src="https://img.youtube.com/vi/It6cPbrX9T0/maxresdefault.jpg" alt="" loading="lazy"></span><b>Elemental Showdown</b><span class="sub">Multiplayer bending battles in VR</span></a></li>
+      <li data-kind="personal"><a href="https://youtu.be/ySCYwlbgv3k" target="_blank" rel="noopener"><span class="pic"><img src="https://img.youtube.com/vi/ySCYwlbgv3k/maxresdefault.jpg" alt="" loading="lazy"></span><b>Invrasion</b><span class="sub">VR demo</span></a></li>
+      <li data-kind="personal"><a href="https://youtu.be/rXJybTGnKFU" target="_blank" rel="noopener"><span class="pic"><img src="https://img.youtube.com/vi/rXJybTGnKFU/maxresdefault.jpg" alt="" loading="lazy"></span><b>CalPolyEats</b><span class="sub">Campus food delivery app</span></a></li>
+      <li data-kind="personal"><a href="https://youtu.be/FytU9CtpbA4" target="_blank" rel="noopener"><span class="pic"><img src="https://img.youtube.com/vi/FytU9CtpbA4/maxresdefault.jpg" alt="" loading="lazy"></span><b>Afremov: Live Inside a Painting</b><span class="sub">VR art piece</span></a></li>
+      <li data-kind="film"><a href="https://youtu.be/mMh5iW7opqE" target="_blank" rel="noopener"><span class="pic"><img src="https://img.youtube.com/vi/mMh5iW7opqE/hqdefault.jpg" alt="" loading="lazy"></span><b>Panera music video</b><span class="sub">Professional video</span></a></li>
+      <li data-kind="film"><a href="https://youtu.be/wuYGa0GU1LI" target="_blank" rel="noopener"><span class="pic"><img src="https://img.youtube.com/vi/wuYGa0GU1LI/hqdefault.jpg" alt="" loading="lazy"></span><b>Logic Gates</b><span class="sub">Extra</span></a></li>
+      <li data-kind="film"><a href="https://youtu.be/uCyQbsJXzQA" target="_blank" rel="noopener"><span class="pic"><img src="https://img.youtube.com/vi/uCyQbsJXzQA/hqdefault.jpg" alt="" loading="lazy"></span><b>Insurance commercial</b><span class="sub">Video test</span></a></li>
+      <li data-kind="film"><a href="https://www.imdb.com/title/tt2709404/" target="_blank" rel="noopener"><span class="pic"><img src="./assets/images/imdb-logo.png" alt="" loading="lazy"></span><b>Italia Garcia: Dream Activist</b><span class="sub">Film credit</span></a></li>
+      <li data-kind="film"><a href="https://www.imdb.com/title/tt3611200/" target="_blank" rel="noopener"><span class="pic"><img src="./assets/images/imdb-logo.png" alt="" loading="lazy"></span><b>A Voice In The Silence</b><span class="sub">Film credit</span></a></li>
+    </ul>
+    <p class="note">I also worked on Lingoverse and Vantage Point, which are both under NDA.</p>
+  </section>
+  <section class="band" id="skills">
     <h2>Skills</h2>
     <dl class="skills">
       <div><dt>Engines</dt><dd>Unity and Unreal Engine</dd></div>
@@ -58,7 +90,7 @@
       <div><dt>Film</dt><dd>Virtual production and filmmaking</dd></div>
     </dl>
   </section>
-  <section class="band">
+  <section class="band panel" id="education">
     <h2>Education</h2>
     <p>I went to Cal Poly Pomona from 2013 to 2018 and earned a B.S. in Computer Science with a minor in Entrepreneurship and Small Business Management.</p>
   </section>

@@ -53,7 +53,7 @@ all('.shots button').forEach((button) => {
   });
 });
 
-// Games: mark the game on screen in the bar at the top
+// Jump bar: mark the section on screen
 const marks = all('.rail a');
 if (marks.length) {
   const watch = new IntersectionObserver((entries) => {
@@ -65,7 +65,7 @@ if (marks.length) {
       });
     });
   }, { rootMargin: '-50% 0px -50% 0px' });
-  all('.game').forEach((game) => watch.observe(game));
+  marks.forEach((mark) => watch.observe(document.querySelector(mark.hash)));
 }
 
 // Projects: filter
