@@ -21,6 +21,16 @@ I’ve worked with **startups, universities, and international clients** to deve
 
 ## 📂 Projects & Experience
 
+### Orion's Reach - **Rule Of 7 Studios**
+📅 In development, Early Access planned for 2027  
+- 1–4 player co-op shooter in Unity 6. [Trailer and screenshots](https://jfcarter.github.io/Portfolio/OrionsReach/)
+
+### Benny's Backrooms - **GameName**
+📅 Steam Early Access, October 2026  
+- Credited as Engineer, Level Designer, Trap Designer and Technical Artist.
+- Rated Very Positive on Steam (87% of 198 reviews, December 2026).
+- [Trailer](https://youtu.be/QEnpP14AGvc) | [Steam page](https://store.steampowered.com/app/2562390/Bennys_Backrooms/)
+
 ### VR/AR Research And Teaching Coordinator - **Cal Poly Pomona**
 📅 October 2022 - March 2023 | August 2024 - Present  
 - Mentored **master's students** and **senior project teams** on Unity 3D development.
@@ -58,5 +68,3 @@ I’ve worked with **startups, universities, and international clients** to deve
 
 This portfolio is hosted using **GitHub Pages** and built with:
 - **HTML, CSS, JavaScript** (Static site)
-- **Bootstrap / TailwindCSS** (for styling)
-- **React / Jekyll / Hugo** (if using a generator, specify)
