@@ -3,228 +3,90 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Je'Don Carter, gameplay and AI developer</title>
-<meta name="description" content="Je'Don Carter is a Unity gameplay, AI and multiplayer developer. Benny's Backrooms (Very Positive on Steam), Orion's Reach, and a CES 2020 Eureka Park contest winner.">
-<meta property="og:title" content="Je'Don Carter, gameplay and AI developer">
-<meta property="og:description" content="Unity gameplay, AI and multiplayer. Benny's Backrooms, Orion's Reach and award-winning VR.">
+<title>Je'Don Carter | Gameplay and AI Developer</title>
+<meta name="description" content="I'm a Unity developer who works on gameplay, AI, and multiplayer. See my work on Benny's Backrooms, Orion's Reach, and a VR product that won at CES 2020.">
+<meta property="og:title" content="Je'Don Carter | Gameplay and AI Developer">
+<meta property="og:description" content="I'm a Unity developer who works on gameplay, AI, and multiplayer. See my work on Benny's Backrooms, Orion's Reach, and a VR product that won at CES 2020.">
 <meta property="og:image" content="https://jfcarter.github.io/Portfolio/OrionsReach/img/raid.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=Saira:wdth,wght@75,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/css/style.css">
 </head>
-<body>
+<body class="over">
+<a class="skip" href="#main">Skip to the page</a>
 
 <header class="top">
-  <a class="brand" href="#top">Je'Don Carter</a>
-  <nav aria-label="Main">
-    <a href="#games">Games</a>
-    <a href="#ai">AI</a>
-    <a href="#leadership">Leadership</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a class="nav-cta" href="#contact">Contact</a>
+  <a class="brand" href="./index.html">Je'Don Carter</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="./games.html">Games</a>
+    <a href="./gameplay.html">Gameplay</a>
+    <a href="./ai.html">AI</a>
+    <a href="./leadership.html">Leadership</a>
+    <a href="./projects.html">Projects</a>
+    <a href="./experience.html">Experience</a>
+    <a href="./contact.html">Contact</a>
   </nav>
 </header>
 
-<main id="top">
-
-  <section class="hero">
-    <div class="hero-text">
-      <h1>I build gameplay, AI and multiplayer in Unity</h1>
-      <p>I'm Je'Don Carter, a developer with 8+ years across games and VR. I've worked on a co-op horror game that's out now on Steam, led the team behind an award-winning VR rehab product, and I'm making my own co-op shooter.</p>
-      <div class="actions">
-        <a class="btn" href="#games">See the games</a>
-        <a class="btn line" href="mailto:JedonCarter@gmail.com">Email me</a>
-      </div>
+<main id="main">
+<section class="select">
+    <div class="back" aria-hidden="true">
+      <img class="on" id="b-benny" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2562390/c20281a1a3bec70509d495436d8a723a0b762982/ss_c20281a1a3bec70509d495436d8a723a0b762982.1920x1080.jpg?t=1796832959" alt="">
+      <img id="b-orion" src="./OrionsReach/img/raid.jpg" alt="">
+      <img id="b-mieron" class="close" src="https://img.youtube.com/vi/m-k9fjYSpSA/sd3.jpg" alt="">
     </div>
-    <img class="hero-img" src="./OrionsReach/img/raid.jpg" alt="An enemy squad opening fire inside a warship in Orion's Reach" width="1600" height="900">
-  </section>
-
-  <section class="proof" aria-label="Highlights">
-    <a href="https://store.steampowered.com/app/2562390/Bennys_Backrooms/" target="_blank" rel="noopener">
-      <b>87% positive</b>
-      <span>Benny's Backrooms is rated Very Positive on Steam from 198 reviews (December 2026)</span>
-    </a>
-    <a href="#leadership">
-      <b>CES 2020 winner</b>
-      <span>Mieron VR won in the Eureka Park Accessibility Contest</span>
-    </a>
-    <a href="#leadership">
-      <b>12+ hospitals</b>
-      <span>received the VR rehabilitation product whose development team I led</span>
-    </a>
-  </section>
-
-  <section class="band rooms" id="games">
-    <div class="split">
-      <a class="video" href="https://youtu.be/QEnpP14AGvc" data-video="QEnpP14AGvc" target="_blank" rel="noopener">
-        <img src="https://img.youtube.com/vi/QEnpP14AGvc/maxresdefault.jpg" alt="Benny's Backrooms trailer: a sharp-toothed creature looms over three explorers in hazmat suits" width="1280" height="720">
-        <span class="play">Play trailer</span>
-      </a>
+    <div class="intro">
       <div>
-        <h2>Benny's Backrooms</h2>
-        <p class="meta">GameName · Steam Early Access, October 2026</p>
-        <p>A co-op horror game where you explore endless, creature-infested rooms armed with a glorified vacuum.</p>
-        <p class="score"><b>Very Positive</b> 87% of 198 Steam reviews</p>
-        <p>I'm credited in four roles:</p>
-        <ul class="roles">
-          <li>Engineer</li><li>Level designer</li><li>Trap designer</li><li>Technical artist</li>
+        <h1>I build gameplay, AI, and multiplayer in Unity</h1>
+        <p class="lede">I'm Je'Don Carter. I've been making games and VR for over 8 years. I've led development teams and I'm making my own co-op shooter.</p>
+        <ul class="roles" aria-label="What I do">
+          <li><a href="./gameplay.html">Gameplay</a></li><li><a href="./ai.html">AI</a></li><li><a href="./gameplay.html">Multiplayer</a></li><li><a href="./projects.html">VR and AR</a></li><li><a href="./leadership.html">Team lead</a></li><li><a href="./leadership.html">Teaching</a></li>
         </ul>
-        <a class="btn" href="https://store.steampowered.com/app/2562390/Bennys_Backrooms/" target="_blank" rel="noopener">View on Steam</a>
       </div>
+      <ul class="wins" aria-label="Accomplishments">
+        <li><a href="./leadership.html"><b class="big">CES 2020 winner</b><span>Led the Mieron VR team to a Eureka Park Accessibility Contest win</span></a></li>
+        <li><a href="./games.html#bennys-backrooms"><b class="big">87% positive on Steam</b><span>Lead developer on Benny's Backrooms, rated Very Positive with 198 reviews</span></a></li>
+        <li><a href="./leadership.html"><b class="big">12+ hospitals</b><span>Led the team that built the Mieron VR rehab product, deployed internationally</span></a></li>
+        <li><a href="./experience.html#mondly"><b class="big">Mondly by Pearson</b><span>Built multiplayer and AI conversations for language learning in VR</span></a></li>
+      </ul>
     </div>
+    <nav class="pick" aria-label="Featured work">
+      <a class="on" data-back="b-benny" href="./games.html#bennys-backrooms" style="--c:#f2d55c"><b>Benny's Backrooms</b><span>Co-op horror</span></a>
+      <a data-back="b-orion" href="./games.html#orions-reach"><b>Orion's Reach</b><span>Co-op space shooter</span></a>
+      <a data-back="b-mieron" href="./leadership.html#mieron-vr" style="--c:#8fd0ee"><b>Mieron VR</b><span>VR rehab for spinal cord injuries</span></a>
+      <a href="./games.html" style="--c:#f5f3ee"><b>All games</b><span>Scroll through everything</span></a>
+    </nav>
   </section>
 
-  <section class="band orion">
-    <div class="split flip">
-      <div>
-        <h2>Orion's Reach</h2>
-        <p class="meta">My own game, Rule Of 7 Studios · Early Access planned for 2027</p>
-        <p>A 1–4 player co-op shooter. Dogfight in space, storm enemy warships on foot, and fight giant monsters to take their powers.</p>
-        <p>I'm building it in Unity 6 with networked co-op, squad AI, ship combat and a shared ability system.</p>
-        <a class="btn" href="./OrionsReach/">Explore the game</a>
-      </div>
-      <a class="video" href="https://youtu.be/N_jGV2Xu5dc" data-video="N_jGV2Xu5dc" target="_blank" rel="noopener">
-        <img src="./OrionsReach/img/attack.jpg" alt="Orion's Reach trailer: a fighter attacking an enemy warship" width="1600" height="900">
-        <span class="play">Play trailer</span>
-      </a>
+  <section class="band glance">
+    <div>
+      <h2>Where I've worked</h2>
+      <ul>
+        <li><b>GameName</b><span>Lead developer on Benny's Backrooms</span></li>
+        <li><b>Mieron VR</b><span>Lead VR software engineer</span></li>
+        <li><b>Mondly by Pearson</b><span>VR software engineer</span></li>
+        <li><b>Cal Poly Pomona</b><span>VR/AR Research and Teaching Coordinator</span></li>
+        <li><b>Neolithic Dawn</b><span>VR gameplay developer and animal AI</span></li>
+        <li><b>High Fidelity</b><span>VR content development intern</span></li>
+        <li><b>My own studios</b><span>Rule Of 7 Studios and Cinnamon Roll Studios</span></li>
+      </ul>
+      <div class="actions"><a class="btn" href="./experience.html">See all my experience</a></div>
     </div>
-    <div class="stills">
-      <figure><img src="./OrionsReach/img/worm.jpg" alt="The giant sand worm boss" loading="lazy"><figcaption>A worm boss that hunts under the sand</figcaption></figure>
-      <figure><img src="./OrionsReach/img/dogfight.jpg" alt="Two enemy fighters chasing the player" loading="lazy"><figcaption>Dogfights around enemy warships</figcaption></figure>
-      <figure><img src="./OrionsReach/img/nova.jpg" alt="Nova, a small drone with an expressive face" loading="lazy"><figcaption>Nova, the drone that carries your powers</figcaption></figure>
-    </div>
+    <blockquote class="say"><p>We hired him to build a complex AI system for our VR project, and he delivered beyond expectations. His deep knowledge of behavior trees and networking made our multiplayer experience feel seamless.</p><cite>Henry McCants</cite></blockquote>
   </section>
-
-  <section class="band" id="ai">
-    <div class="intro">
-      <h2>AI that hunts, takes cover and works as a pack</h2>
-      <p>I design modular behavior trees, so one set of parts can drive many kinds of character.</p>
-    </div>
-    <figure class="tree">
-      <div><img src="./assets/images/gallery/ShooterAI.png" alt="A large behavior tree running in Behavior Designer, with active branches lit green" loading="lazy"></div>
-      <figcaption>One of my shooter AI trees while it runs: cover seeking, target choice and tactical movement.</figcaption>
-    </figure>
-    <div class="cols three">
-      <div><h3>Wildlife</h3><p>Predator, prey and companion animals for Neolithic Dawn, a multiplayer VR game. Players can tame them or fight them.</p></div>
-      <div><h3>Enemy squads</h3><p>Officers, snipers, shield troopers and power-wielding elites that fight together in Orion's Reach.</p></div>
-      <div><h3>Conversation</h3><p>AI characters for a networked language-learning app, with speech-to-text and text-to-speech in several languages.</p></div>
-    </div>
-    <blockquote class="wide">
-      <p>We hired him to build a complex AI system for our VR project, and he delivered beyond expectations. His deep knowledge of behavior trees and networking made our multiplayer experience feel seamless.</p>
-      <cite>Henry McCants</cite>
-    </blockquote>
-  </section>
-
-  <section class="band lead" id="leadership">
-    <div class="split">
-      <div>
-        <h2>Leading teams, and teaching the next ones</h2>
-        <p>At Mieron VR I led the development team on a rehabilitation product for people with spinal cord injuries. It's been deployed in over a dozen hospitals internationally.</p>
-        <p class="award"><b>CES 2020 Eureka Park</b> Accessibility Contest winner, one of five companies chosen</p>
-        <p>At Cal Poly Pomona I coordinate VR/AR research and teaching. I guide master's research, mentor senior project teams, review code and give tech talks.</p>
-      </div>
-      <a class="video" href="https://www.youtube.com/watch?v=m-k9fjYSpSA&t=10s" data-video="m-k9fjYSpSA" target="_blank" rel="noopener">
-        <img src="https://img.youtube.com/vi/m-k9fjYSpSA/hqdefault.jpg" alt="Mieron VR video: a patient wearing a VR headset" loading="lazy">
-        <span class="play">Play Mieron video</span>
-      </a>
-    </div>
-    <div class="cols three quotes">
-      <blockquote><p>His work leading our development team led to us winning the CES Eureka Park award.</p><cite>Jessica Maslin, Mieron VR</cite></blockquote>
-      <blockquote><p>When we were done banging our heads against the wall trying to find a solution Jedon was always who we turned to.</p><cite>Corey Schiffer</cite></blockquote>
-      <blockquote><p>He guided our senior project team through Unity development, teaching us best practices that we still use today.</p><cite>Mohammed Hussain</cite></blockquote>
-    </div>
-  </section>
-
-  <section class="band" id="gameplay">
-    <div class="intro">
-      <h2>Gameplay systems in motion</h2>
-      <p>Prototypes and features from my VR and multiplayer work.</p>
-    </div>
-    <div class="cols three clips">
-      <figure><img src="./assets/images/gallery/Multiplayer.gif" alt="Two players shooting at each other in a sci-fi game" loading="lazy"><figcaption><b>Networked combat</b> A live match against a player across the country.</figcaption></figure>
-      <figure><img src="./assets/images/gallery/CharacterWeaponModule.gif" alt="Swapping parts on a sci-fi weapon in VR" loading="lazy"><figcaption><b>Modular weapons</b> Swap weapons by changing modules on the handle.</figcaption></figure>
-      <figure><img src="./assets/images/gallery/FlyingShip.gif" alt="Flying a spaceship from the cockpit in VR" loading="lazy"><figcaption><b>VR flight</b> Hands-on ship controls with physics-driven flight.</figcaption></figure>
-      <figure><img src="./assets/images/gallery/CombatAndRoleplayGif.gif" alt="A tabletop battle and first-person roleplay in VR" loading="lazy"><figcaption><b>Tabletop in VR</b> Turn-based combat that moves into first-person roleplay.</figcaption></figure>
-      <figure><img src="./assets/images/gallery/GMAdventurerOrcTakeoverSmaller.gif" alt="A dungeon master taking control of an orc in VR" loading="lazy"><figcaption><b>Dungeon Master tools</b> Spawn, control and roleplay any character.</figcaption></figure>
-      <figure><img src="./assets/images/gallery/elemental_showdown_gameplay.gif" alt="Raising and throwing rocks in an earthbending game" loading="lazy"><figcaption><b>Earthbending</b> Networked physics and terrain you can reshape.</figcaption></figure>
-    </div>
-  </section>
-
-  <section class="band tint" id="projects">
-    <div class="intro row">
-      <h2>More projects</h2>
-      <div class="filters" role="group" aria-label="Filter projects">
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" data-filter="professional" aria-pressed="false">Professional</button>
-        <button type="button" data-filter="personal" aria-pressed="false">Personal</button>
-        <button type="button" data-filter="film" aria-pressed="false">Film and extras</button>
-      </div>
-    </div>
-    <ul class="cards">
-      <li data-kind="professional"><a href="https://store.steampowered.com/app/2018960/Neolithic_Dawn/" target="_blank" rel="noopener"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018960/b0f07b2a98d6877478a3da4848299896e44ace36/header.jpg?t=1798006059" alt="" loading="lazy"><b>Neolithic Dawn</b><span>Animal AI for a VR survival game</span></a></li>
-      <li data-kind="professional"><a href="https://youtu.be/OxeGAmq1U_c" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/OxeGAmq1U_c/hqdefault.jpg" alt="" loading="lazy"><b>Legends And Lore</b><span>Tabletop roleplaying in VR</span></a></li>
-      <li data-kind="professional"><a href="https://youtu.be/ff0kVCBfA0o" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/ff0kVCBfA0o/hqdefault.jpg" alt="" loading="lazy"><b>High Fidelity</b><span>Social VR content, internship</span></a></li>
-      <li data-kind="personal"><a href="https://youtu.be/It6cPbrX9T0" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/It6cPbrX9T0/hqdefault.jpg" alt="" loading="lazy"><b>Elemental Showdown</b><span>Multiplayer bending battles in VR</span></a></li>
-      <li data-kind="personal"><a href="https://youtu.be/ySCYwlbgv3k" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/ySCYwlbgv3k/hqdefault.jpg" alt="" loading="lazy"><b>Invrasion</b><span>VR demo</span></a></li>
-      <li data-kind="personal"><a href="https://youtu.be/rXJybTGnKFU" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/rXJybTGnKFU/hqdefault.jpg" alt="" loading="lazy"><b>CalPolyEats</b><span>Campus food delivery app</span></a></li>
-      <li data-kind="personal"><a href="https://youtu.be/FytU9CtpbA4" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/FytU9CtpbA4/hqdefault.jpg" alt="" loading="lazy"><b>Afremov: Live Inside a Painting</b><span>VR art piece</span></a></li>
-      <li data-kind="film"><a href="https://youtu.be/wuYGa0GU1LI" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/wuYGa0GU1LI/hqdefault.jpg" alt="" loading="lazy"><b>Logic Gates</b><span>Extra</span></a></li>
-      <li data-kind="film"><a href="https://youtu.be/mMh5iW7opqE" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/mMh5iW7opqE/hqdefault.jpg" alt="" loading="lazy"><b>Panera music video</b><span>Professional video</span></a></li>
-      <li data-kind="film"><a href="https://youtu.be/uCyQbsJXzQA" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/uCyQbsJXzQA/hqdefault.jpg" alt="" loading="lazy"><b>Insurance commercial</b><span>Video test</span></a></li>
-      <li data-kind="film"><a href="https://www.imdb.com/title/tt2709404/" target="_blank" rel="noopener"><img src="./assets/images/imdb-logo.png" alt="" loading="lazy"><b>Italia Garcia: Dream Activist</b><span>Film credit</span></a></li>
-      <li data-kind="film"><a href="https://www.imdb.com/title/tt3611200/" target="_blank" rel="noopener"><img src="./assets/images/imdb-logo.png" alt="" loading="lazy"><b>A Voice In The Silence</b><span>Film credit</span></a></li>
-    </ul>
-    <p class="also">Two more professional projects, Lingoverse and Vantage Point, are under NDA.</p>
-  </section>
-
-  <section class="band" id="experience">
-    <div class="resume">
-      <div>
-        <h2>Experience</h2>
-        <ol class="jobs">
-          <li><h3>Benny's Backrooms, GameName</h3><p class="meta">Steam Early Access, October 2026</p><p>Engineer, level designer, trap designer and technical artist on a co-op horror game.</p></li>
-          <li><h3>VR/AR Research and Teaching Coordinator, Cal Poly Pomona</h3><p class="meta">August 2024 – Present, and October 2022 – March 2023</p><p>Guide master's research, mentor senior project teams, teach Unity, review code and give talks on interaction design, optimization and cross-platform deployment.</p></li>
-          <li><h3>Owner, Cinnamon Roll Studios</h3><p class="meta">January 2021 – Present</p><p>Build networked, cross-platform VR apps for training, simulation and games.</p></li>
-          <li><h3>VR Gameplay Developer, Neolithic Dawn</h3><p class="meta">February 2024 – July 2024</p><p>Built the animal AI with Behavior Designer, and networked fighting mechanics with Photon PUN 2.</p></li>
-          <li><h3>VR Software Engineer</h3><p class="meta">April 2023 – January 2024</p><p>Built a multiplayer language-learning app with Photon Fusion, AI conversations and multi-language speech.</p></li>
-          <li><h3>Lead VR Software Engineer</h3><p class="meta">April 2023 – January 2024</p><p>Led the team on a VR rehabilitation product deployed in over a dozen hospitals. CES Eureka Park winner.</p></li>
-          <li><h3>Virtual Reality Unity Developer</h3><p class="meta">August 2018 – March 2019</p><p>Built workplace training with 360° video, data visualization, VR interaction and web APIs.</p></li>
-          <li><h3>VR Content Development Intern, High Fidelity</h3><p class="meta">June 2017 – September 2017</p><p>Built user content and projects that passed messages between server and client scripts.</p></li>
-        </ol>
-      </div>
-      <div class="side">
-        <h2>Skills</h2>
-        <dl>
-          <dt>Engines</dt><dd>Unity, Unreal Engine</dd>
-          <dt>Languages</dt><dd>C# (advanced). Familiar with C++, JavaScript, Java, HTML, CSS and Blueprint</dd>
-          <dt>Multiplayer</dt><dd>Mirror, Photon Fusion, Photon PUN</dd>
-          <dt>AI</dt><dd>Behavior Designer, behavior trees</dd>
-          <dt>VR and AR</dt><dd>OpenXR, XR Toolkit, SteamVR, Oculus Integration, VRTK, Vuforia, ARCore</dd>
-          <dt>Platforms</dt><dd>PC, Android, iOS, and Oculus, HTC and Pico headsets</dd>
-          <dt>Also</dt><dd>Virtual production, filmmaking</dd>
-        </dl>
-        <h2>Education</h2>
-        <h3>Cal Poly Pomona</h3>
-        <p class="meta">2013 – 2018</p>
-        <p>B.S. in Computer Science, with a minor in Entrepreneurship and Small Business Management.</p>
-      </div>
-    </div>
-  </section>
-
 </main>
 
-<footer class="band contact" id="contact">
-  <img src="./assets/images/ProfilePictureVR.png" alt="Je'Don Carter wearing an AR headset" width="150" height="150" loading="lazy">
-  <div>
-    <h2>Let's make something</h2>
-    <p><a href="mailto:JedonCarter@gmail.com">JedonCarter@gmail.com</a></p>
-    <p><a href="tel:+19512305770">+1 (951) 230-5770</a></p>
-    <p>Cypress, California · <a href="https://github.com/jfcarter" target="_blank" rel="noopener">GitHub</a></p>
-  </div>
+<footer class="end">
+  <h2>Get in touch</h2>
+  <ul>
+    <li><a href="mailto:JedonCarter@gmail.com">JedonCarter@gmail.com</a></li>
+    <li><a href="tel:+19512305770">+1 (951) 230-5770</a></li>
+    <li><a href="https://github.com/jfcarter" target="_blank" rel="noopener">GitHub</a></li>
+  </ul>
 </footer>
 
 <script src="./assets/js/script.js"></script>

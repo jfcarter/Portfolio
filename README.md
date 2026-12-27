@@ -1,70 +1,51 @@
-# Je'Don Carter - Developer Portfolio
+# Je'Don Carter's Portfolio
 
-Welcome to my **developer portfolio**! This site showcases my experience as a **gameplay, AI, and VR/AR developer**, highlighting my projects, skills, and work in **Unity 3D, Unreal Engine, and AI-driven simulations**.
+This is the code for my portfolio site. You can see it live at https://jfcarter.github.io/Portfolio/
 
-## 🚀 About Me
+## About me
 
-I’m a **Gameplay & Content Developer** with over **8 years** of experience specializing in:
-- **VR/AR Development**: Creating immersive experiences for training, gaming, and simulations.
-- **AI & Networking**: Implementing behavior trees, Photon Fusion, and real-time multiplayer interactions.
-- **Game Development**: Building AI-driven characters, procedural systems, and interactive gameplay.
+I'm a gameplay, AI, and VR/AR developer with over 8 years of experience, mostly in Unity. I've worked with startups, universities, and international clients on games, training, and simulations. A VR rehab product I led the team on won at CES Eureka Park and was deployed in over a dozen hospitals.
 
-I’ve worked with **startups, universities, and international clients** to develop cutting-edge projects in the **VR/AR, gaming, and AI** space. My work has been recognized at **CES Eureka Park** and deployed in hospitals and classrooms worldwide.
+## Projects and experience
 
----
+### Orion's Reach, Rule Of 7 Studios
+In development. Early Access is planned for 2027.
 
-## 🖥️ Live Demo
+My own co-op shooter for 1 to 4 players, made in Unity 6. [Trailer and screenshots](https://jfcarter.github.io/Portfolio/OrionsReach/)
 
-🔗 **Check out the live site:** (https://jfcarter.github.io/Portfolio/)
+### Benny's Backrooms, GameName
+In Steam Early Access since October 2026.
 
----
+I was the lead developer. I also did level design, trap design, and technical art. The game is rated Very Positive on Steam, with 87% of 198 reviews positive as of December 2026. [Trailer](https://youtu.be/QEnpP14AGvc) and [Steam page](https://store.steampowered.com/app/2562390/Bennys_Backrooms/)
 
-## 📂 Projects & Experience
+### VR/AR Research and Teaching Coordinator, Cal Poly Pomona
+October 2022 to March 2023 and August 2024 to present
 
-### Orion's Reach - **Rule Of 7 Studios**
-📅 In development, Early Access planned for 2027  
-- 1–4 player co-op shooter in Unity 6. [Trailer and screenshots](https://jfcarter.github.io/Portfolio/OrionsReach/)
+I mentor master's students and senior project teams on Unity development. I also run VR/AR workshops, give tech talks, and help troubleshoot research projects.
 
-### Benny's Backrooms - **GameName**
-📅 Steam Early Access, October 2026  
-- Credited as Engineer, Level Designer, Trap Designer and Technical Artist.
-- Rated Very Positive on Steam (87% of 198 reviews, December 2026).
-- [Trailer](https://youtu.be/QEnpP14AGvc) | [Steam page](https://store.steampowered.com/app/2562390/Bennys_Backrooms/)
+### Owner, Cinnamon Roll Studios
+January 2021 to present
 
-### VR/AR Research And Teaching Coordinator - **Cal Poly Pomona**
-📅 October 2022 - March 2023 | August 2024 - Present  
-- Mentored **master's students** and **senior project teams** on Unity 3D development.
-- Conducted **VR/AR workshops**, technical talks, and hands-on training.
-- Provided **troubleshooting support** for research projects in XR.
+I build networked VR apps for training, simulations, and games on multiple platforms. I've partnered with dozens of companies on custom Unity projects.
 
-### Owner - **Cinnamon Roll Studios**
-📅 January 2021 - Present  
-- Developed **networked cross-platform VR applications** for training, simulations, and games.
-- Partnered with **dozens of companies** to create custom Unity-based solutions.
+### VR Software Engineer, Mondly by Pearson
+April 2023 to January 2024
 
-### VR Gameplay Developer - **Neolithic Dawn**
-📅 February 2024 - July 2024  
-- Designed **AI systems** for tamable and fightable wildlife in a prehistoric VR world.
-- Used **Behavior Designer** for modular **predator, prey, and companion AI**.
-- Integrated **Photon PUN 2** for multiplayer mechanics.
+I built multiplayer with Photon Fusion, AI conversations, and speech in multiple languages for a language learning app.
 
----
+### VR Gameplay Developer, Neolithic Dawn
+February 2024 to July 2024
 
-## 🛠️ Technologies & Skills
+I built the AI for predators, prey, and companion animals with Behavior Designer. Players can tame them or fight them. I also worked on the multiplayer mechanics with Photon PUN 2.
 
-**Languages & Tools:**
-- **Primary:** C#, Unity 3D, Behavior Designer, Photon Fusion, Mirror Networking
-- **Familiar:** C++, JavaScript, HTML/CSS, Unreal Engine (Blueprints)
+## Skills
 
-**Specialties:**
-- VR/AR Development (Unity XR, SteamVR, OpenXR)
-- AI & Behavior Trees (Enemy AI, Procedural AI, NPC Behaviors)
-- Multiplayer & Networking (Real-time Sync, FPS Mechanics)
-- Gameplay Mechanics (Weapons, Combat AI, Physics-based Interactions)
+**Main tools:** C#, Unity, Behavior Designer, Photon Fusion, and Mirror
 
----
+**Also familiar with:** C++, JavaScript, HTML, CSS, and Unreal Engine Blueprints
 
-## 📜 How This Portfolio Was Built
+**What I work on most:** VR and AR, enemy and NPC AI, multiplayer, weapons, combat, and physics
 
-This portfolio is hosted using **GitHub Pages** and built with:
-- **HTML, CSS, JavaScript** (Static site)
+## How the site is built
+
+It's a static site made with HTML, CSS, and JavaScript, hosted on GitHub Pages.

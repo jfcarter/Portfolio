@@ -3,123 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Orion's Reach · Co-op sci-fi shooter by Rule Of 7 Studios</title>
-<meta name="description" content="Orion's Reach is a 1–4 player co-op first-person shooter: dogfight in space, storm enemy warships on foot, and fight giant monsters to take their powers. Coming to Steam in 2027.">
-<meta property="og:title" content="Orion's Reach">
-<meta property="og:description" content="Fight their ships. Slay their monsters. Take their power. A 1–4 player co-op shooter coming to Steam in 2027.">
-<meta property="og:image" content="img/capital.jpg">
+<title>Orion's Reach | Je'Don Carter</title>
+<meta name="description" content="Orion's Reach is a co-op first person shooter for 1 to 4 players by Rule Of 7 Studios, coming to Steam in 2027.">
+<meta property="og:title" content="Orion's Reach | Je'Don Carter">
+<meta property="og:description" content="Orion's Reach is a co-op first person shooter for 1 to 4 players by Rule Of 7 Studios, coming to Steam in 2027.">
+<meta property="og:image" content="https://jfcarter.github.io/Portfolio/OrionsReach/img/capital.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<style>
-  :root { --bg:#070b10; --panel:#0e151e; --line:#1f2c38; --text:#d6e0e9; --dim:#8696a5; --accent:#7fb4d6; --gold:#e7b45a; }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  html { scroll-behavior:smooth; }
-  body { background:var(--bg); color:var(--text); font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif; line-height:1.6; }
-  a { color:var(--accent); }
-  .hero { position:relative; min-height:92vh; display:flex; align-items:flex-end; background:url(img/capital.jpg) center/cover no-repeat; }
-  .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(7,11,16,.15) 0%, rgba(7,11,16,.35) 45%, var(--bg) 100%); }
-  .hero-inner { position:relative; z-index:1; width:100%; max-width:1100px; margin:0 auto; padding:0 28px 9vh; }
-  .eyebrow { font-size:.8rem; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); }
-  h1 { font-size:clamp(2.8rem, 8vw, 6rem); font-weight:300; letter-spacing:.06em; color:#fff; line-height:1.05; margin:.3rem 0 .6rem; }
-  h1 b { font-weight:700; }
-  .tagline { font-size:clamp(1.1rem, 2.4vw, 1.5rem); color:var(--gold); }
-  .sub { max-width:640px; margin-top:.8rem; color:#c3cfda; font-size:1.05rem; }
-  .badge { display:inline-block; margin-top:1.6rem; padding:.6rem 1.1rem; border:1px solid var(--gold); color:var(--gold); border-radius:4px; font-size:.85rem; letter-spacing:.12em; text-transform:uppercase; }
-  section { max-width:1100px; margin:0 auto; padding:80px 28px; }
-  h2 { font-size:.8rem; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem; }
-  .lead { font-size:1.35rem; color:#fff; font-weight:300; max-width:820px; }
-  .story { margin-top:1.2rem; max-width:760px; color:#b9c6d2; }
-  .trailer { position:relative; width:100%; aspect-ratio:16/9; border:1px solid var(--line); border-radius:6px; overflow:hidden; background:#000; }
-  .trailer iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
-  .feature { display:grid; grid-template-columns:1.25fr 1fr; gap:40px; align-items:center; padding:40px 0; border-top:1px solid var(--line); }
-  .feature:nth-child(even) .img { order:2; }
-  .feature img { width:100%; border-radius:6px; display:block; border:1px solid var(--line); }
-  .feature h3 { font-size:1.6rem; font-weight:400; color:#fff; margin-bottom:.6rem; }
-  .feature p { color:#b9c6d2; }
-  .strip { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
-  .strip img { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:4px; border:1px solid var(--line); }
-  .facts { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:20px; }
-  .fact { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:16px; }
-  .fact b { display:block; color:#fff; font-size:1.05rem; }
-  .fact span { color:var(--dim); font-size:.9rem; }
-  footer { border-top:1px solid var(--line); padding:36px 28px 60px; text-align:center; color:var(--dim); font-size:.9rem; }
-  footer .soon { color:var(--text); margin-bottom:.4rem; }
-  @media (max-width:800px) { .feature { grid-template-columns:1fr; } .feature:nth-child(even) .img { order:0; } .facts { grid-template-columns:1fr 1fr; } .strip { grid-template-columns:1fr 1fr; } }
-</style>
+<link rel="shortcut icon" href="../assets/images/logo.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=Saira:wdth,wght@75,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
 </head>
-<body>
-  <header class="hero">
-    <div class="hero-inner">
-      <div class="eyebrow">Rule Of 7 Studios · 1–4 player co-op · PC</div>
-      <h1><b>ORION'S</b> REACH</h1>
-      <div class="tagline">Fight their ships. Slay their monsters. Take their power.</div>
-      <p class="sub">A co-op first-person shooter where you dogfight in space, storm enemy warships on foot, and fight giant monsters to take their powers.</p>
-      <div class="badge">Coming to Steam · Early Access 2027</div>
-    </div>
-  </header>
+<body class="over">
+<a class="skip" href="#main">Skip to the page</a>
 
-  <section id="trailer" style="padding-bottom:0">
-    <h2>Watch the trailer</h2>
-    <div class="trailer">
-      <iframe src="https://www.youtube-nocookie.com/embed/N_jGV2Xu5dc?rel=0" title="Orion's Reach pre-alpha gameplay trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
-    </div>
-    <p style="color:var(--dim);font-size:.85rem;margin-top:10px">Pre-alpha gameplay. Trouble playing it? <a href="https://youtu.be/N_jGV2Xu5dc">Watch on YouTube</a>.</p>
-  </section>
+<header class="top">
+  <a class="brand" href="../index.html">Je'Don Carter</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="../games.html">Games</a>
+    <a href="../gameplay.html">Gameplay</a>
+    <a href="../ai.html">AI</a>
+    <a href="../leadership.html">Leadership</a>
+    <a href="../projects.html">Projects</a>
+    <a href="../experience.html">Experience</a>
+    <a href="../contact.html">Contact</a>
+  </nav>
+</header>
 
-  <section>
-    <h2>The game</h2>
-    <p class="lead">You're a hotshot pilot fresh out of a lab experiment that gave you powers, visions and a target on your back. Your smuggler crew risked everything to break you out.</p>
-    <p class="story">Now the visions lead you to the Leviathans, the enemy's massive warships, and to the Heralds waiting in the worlds beyond their gates: monsters whose arrival warns of something far worse coming. Defeat them, take their power, and find out what was done to you, and why.</p>
-  </section>
-
-  <section style="padding-top:0">
-    <div class="feature">
-      <div class="img"><img src="img/attack.jpg" alt="The player's fighter attacking an enemy warship"></div>
-      <div><h3>Fight in space</h3><p>Launch fighters from your own capital ship and dogfight around enemy warships, or take the helm and fire its heavy guns. When the ship takes a beating, the crew calls out the damage and you patch it up.</p></div>
-    </div>
-    <div class="feature">
-      <div class="img"><img src="img/raid.jpg" alt="An enemy squad inside an enemy warship"></div>
-      <div><h3>Fight on foot</h3><p>Every enemy warship is a handcrafted raid. Shoot through squads of officers, snipers, shield troopers and power-wielding elites with guns, melee and the powers you've earned.</p></div>
-    </div>
-    <div class="feature">
-      <div class="img"><img src="img/worm.jpg" alt="The sand worm boss"></div>
-      <div><h3>Fight giant monsters</h3><p>Every raid ends at a gate to another world and the Herald waiting there. Each Herald is built around a mechanic of its own. The first is a giant worm that hunts beneath a sea of sand like a shark.</p></div>
-    </div>
-    <div class="feature">
-      <div class="img"><img src="img/nova.jpg" alt="Nova, the drone that carries your powers"></div>
-      <div><h3>Every power is a trophy</h3><p>Beat a Herald and take a shard of its power: whatever it did to you, you can now do on a smaller scale. Shards are never bought. They ride in Nova, a small drone at your shoulder that wears its mood on its face.</p></div>
-    </div>
-    <div class="feature">
-      <div class="img"><img src="img/dogfight.jpg" alt="Two enemy fighters chasing the player's fighter"></div>
-      <div><h3>Solo-first, better with friends</h3><p>Every system works alone: the crew runs the ship and has your back. Bring up to three friends and things get louder. Fly in formation, raid together, and combine your powers in the same fight.</p></div>
+<main id="main">
+<section class="poster">
+    <div>
+      <h1>Orion's Reach</h1>
+      <p class="tag">Fight their ships. Slay their monsters. Take their power.</p>
+      <p class="lede">A co-op first person shooter for 1 to 4 players by Rule Of 7 Studios. It's coming to Steam Early Access in 2027.</p>
+      <div class="actions"><a class="btn play" href="https://youtu.be/N_jGV2Xu5dc" data-video="N_jGV2Xu5dc" data-title="Orion's Reach trailer" target="_blank" rel="noopener">Play trailer</a><a class="btn alt" href="../games.html">All my games</a></div>
     </div>
   </section>
-
-  <section style="padding-top:0">
+  <section class="band">
+    <h2>The story</h2>
+    <p>You're a hotshot pilot fresh out of a lab experiment that gave you powers, visions, and a target on your back. Your smuggler crew risked everything to break you out.</p>
+    <p style="margin-top:16px;max-width:46em;font-size:1.1rem;color:var(--dim)">Now the visions are leading you to the Leviathans, which are the enemy's massive warships. Each one guards a gate to another world and a monster called a Herald is waiting on the other side. When Heralds show up, something far worse is on its way. Defeat them, take their power, and find out what was done to you and why.</p>
+  </section>
+  <section class="band feats">
+    <article><img src="img/attack.jpg" alt="The player's fighter attacking an enemy warship" loading="lazy" width="1600" height="900"><div><h2>Fight in space</h2><p>Launch fighters from your own capital ship and dogfight around enemy warships or take the helm and fire its heavy guns. When the ship takes a beating, the crew calls out the damage and you patch it up.</p></div></article>
+    <article><img src="img/raid.jpg" alt="An enemy squad inside an enemy warship" loading="lazy" width="1600" height="900"><div><h2>Fight on foot</h2><p>Every enemy warship is a raid built by hand. Fight through squads of officers, snipers, shield troopers, and elites with powers of their own. You'll have guns, melee, and the powers you've earned.</p></div></article>
+    <article><img src="img/worm.jpg" alt="The sand worm boss" loading="lazy" width="1600" height="900"><div><h2>Fight giant monsters</h2><p>Every raid ends at a gate to another world, where a Herald is waiting for you. Each Herald has its own mechanic. The first one is a giant worm that hunts under the sand like a shark.</p></div></article>
+    <article><img src="img/nova.jpg" alt="Nova, the drone that carries your powers" loading="lazy" width="1600" height="900"><div><h2>Take their powers</h2><p>When you beat a Herald, you take a shard of its power. Whatever it did to you, you can now do on a smaller scale. You can't buy shards, so you have to earn them. Nova, the small drone at your shoulder, carries them for you and shows its mood on its face.</p></div></article>
+    <article><img src="img/dogfight.jpg" alt="Two enemy fighters chasing the player's fighter" loading="lazy" width="1600" height="900"><div><h2>Play solo or with friends</h2><p>You can play the whole game alone and your crew will run the ship and have your back. You can also bring up to three friends to fly in formation, raid together, and combine your powers in the same fight.</p></div></article>
+  </section>
+  <section class="band panel">
     <h2>Screenshots</h2>
+    <p>The game is still in development, so some of the art is placeholder.</p>
     <div class="strip">
-      <img src="img/dogfight.jpg" alt="Two enemy fighters chasing the player's fighter">
-      <img src="img/raid.jpg" alt="An enemy squad inside an enemy warship">
-      <img src="img/guns.jpg" alt="Six of the game's 24 guns">
-      <img src="img/turrets.jpg" alt="Ship turrets">
-      <img src="img/warp.jpg" alt="Warping from the bridge">
-      <img src="img/hulls.jpg" alt="A custom fighter hull">
-      <img src="img/ship.jpg" alt="The capital ship near a ringed planet">
-      <img src="img/formation.jpg" alt="Fighters leaving the capital ship">
-      <img src="img/capital.jpg" alt="The capital ship">
-    </div>
-    <p style="color:var(--dim);font-size:.85rem;margin-top:10px">In development. Some art is placeholder.</p>
-
-    <div class="facts">
-      <div class="fact"><b>1–4 players</b><span>Online co-op or solo</span></div>
-      <div class="fact"><b>PC (Steam)</b><span>Early Access 2027</span></div>
-      <div class="fact"><b>Unity 6</b><span>Built by Rule Of 7 Studios</span></div>
-      <div class="fact"><b>Inspired by</b><span>Remnant, Elite Dangerous, Halo</span></div>
+      <img src="img/capital.jpg" alt="The capital ship in front of a nebula" loading="lazy">
+      <img src="img/guns.jpg" alt="Six of the game's guns" loading="lazy">
+      <img src="img/turrets.jpg" alt="Ship turrets" loading="lazy">
+      <img src="img/warp.jpg" alt="Warping from the bridge" loading="lazy">
+      <img src="img/hulls.jpg" alt="Fighter hulls you can choose from" loading="lazy">
+      <img src="img/ship.jpg" alt="The capital ship near a ringed planet" loading="lazy">
+      <img src="img/formation.jpg" alt="Fighters leaving the capital ship" loading="lazy">
+      <img src="img/fighter.jpg" alt="A player fighter" loading="lazy">
+      <img src="img/fighter_close.jpg" alt="A fighter up close" loading="lazy">
     </div>
   </section>
+</main>
 
-  <footer>
-    <div class="soon">The full website and Steam page launch once the game is further along.</div>
-    <div>© 2026 Rule Of 7 Studios · <a href="https://jfcarter.github.io/Portfolio">Je'Don Carter</a> · <a href="mailto:JedonCarter@gmail.com">JedonCarter@gmail.com</a></div>
-  </footer>
+<footer class="end">
+  <h2>Get in touch</h2>
+  <ul>
+    <li><a href="mailto:JedonCarter@gmail.com">JedonCarter@gmail.com</a></li>
+    <li><a href="tel:+19512305770">+1 (951) 230-5770</a></li>
+    <li><a href="https://github.com/jfcarter" target="_blank" rel="noopener">GitHub</a></li>
+  </ul>
+</footer>
+
+<script src="../assets/js/script.js"></script>
 </body>
 </html>
