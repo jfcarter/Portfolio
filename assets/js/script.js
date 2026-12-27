@@ -33,17 +33,6 @@ all('[data-video]').forEach((link) => {
   });
 });
 
-// Home: pointing at a game shows it behind the menu
-const picks = all('.pick a[data-back]');
-picks.forEach((pick) => {
-  const show = () => {
-    picks.forEach((other) => other.classList.toggle('on', other === pick));
-    all('.back img').forEach((img) => img.classList.toggle('on', img.id === pick.dataset.back));
-  };
-  pick.addEventListener('pointerenter', show);
-  pick.addEventListener('focus', show);
-});
-
 // Games: screenshots change the picture behind the game
 all('.shots button').forEach((button) => {
   button.addEventListener('click', () => {
